@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>גיא פלג</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+<section class="section">
+
+    <div id="MyId" class="items">
+      <p class="parag">This is the first paragraph.</p>
+      <p class="parag">This is the second paragraph.</p>
+      <p class="parag">This is the third paragraph.</p>
+    </div>
+    
+    <button onClick="changeColor('red')">Make Red</button>
+    <button onClick="changeColor('blue')">Make Blue</button>
+    <button onClick="changeColor('green')">Make Green</button>
+
+</section>
+
+
+<section class="section">
+    <div class="light-theme">
+        <p>This is a sample paragraph.</p>
+        <button onClick="toggleTheme()">Toggle Theme</button>
+    </div>
+</section>
+
+
+<section class="section">
+    <div class="show">
+        <p>טקסט לדוגמא</p>
+    </div>
+    <button onClick="toggleVisibility()">Toggle Visibility</button>
+</section>
+
+
+<section class="section">
+     <h2>בחר כרטיסייה:</h2>
+     
+  <div class="tabs">
+    <button class="tab-btn active" onclick="showTab(0)">טאב 1</button>
+    <button class="tab-btn" onclick="showTab(1)">טאב 2</button>
+    <button class="tab-btn" onclick="showTab(2)">טאב 3</button>
+  </div> 
+
+  <div id="display">
+    <p class="tab-content">תוכן טאב</p>
+  </div>
+
+</section>
+
+
+<section class="section">
+    <list id="myList">
+        <li class="row"  onclick="changeListStyle(0)">פריט  1</li>
+        <li class="row"  onclick="changeListStyle(1)">פריט 2</li>
+        <li class="row"  onclick="changeListStyle(2)">פריט 3</li>
+        <li class="row"  onclick="changeListStyle(3)">פריט 4</li>
+        <li class="row"  onclick="changeListStyle(4)">פריט 5</li>
+    </list>
+</section>
+
+
+<script src="js.js"></script>
+
+</body>
+
+</html>
